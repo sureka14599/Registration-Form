@@ -1,0 +1,68 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+  height: 100vh;
+}
+
+.form-wrapper {
+  min-height: 100vh;
+}
+
+.form-card {
+  background-color: #0c1f49;
+  padding: 35px;
+  border-radius: 18px;
+  width: 100%;
+  max-width: 420px;
+  color: #ffffff;
+}
+
+.form-card h3 {
+  color: #38bdf8;
+}
+
+.form-label {
+  color: #d1d5db;
+  font-weight: 500;
+}
+
+.form-control {
+  background-color: #656565;
+  border: 1px solid #43464b;
+  color: #ffffff;
+  border-radius: 10px;
+}
+
+.form-control::placeholder {
+  color: #9ca3af;
+}
+
+.form-control:focus {
+  border-color: #171817;
+  box-shadow: 0 0 0 0.2rem rgba(71, 72, 73, 0.25);
+  background-color: #5f645f;
+  color: #ffffff;
+}
+
+.btn-primary {
+  background-color: #06506f;
+  border: none;
+  font-weight: 600;
+  border-radius: 10px;
+}
+
+.btn-primary:hover {
+  background-color: #0ea5e9;
+}
+
+.error-text {
+  color: #f87171;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 576px) {
+  .form-card {
+    padding: 25px;
+  }
+}

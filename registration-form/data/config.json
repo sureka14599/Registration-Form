@@ -1,0 +1,5 @@
+{
+  "formType": "registration",
+  "emailValidation": true,
+  "passwordMatchRequired": true
+}
